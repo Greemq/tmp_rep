@@ -6,31 +6,32 @@ import plotly.graph_objects as go
 
 # login procedure
 # This is a simple login mechanism for demonstration purposes.
-USER_CREDENTIALS = {
-    "ktzh": "ktzhpass"
-}
-
-def login():
-    st.title("Login")
-    with st.form("login_form"):
-        username = st.text_input("Username")
-        password = st.text_input("Password", type="password")
-        submitted = st.form_submit_button("Login")
-
-        if submitted:
-            if USER_CREDENTIALS.get(username) == password:
-                st.session_state.logged_in = True
-                st.rerun()
-            else:
-                st.error("Invalid username or password")
+# Убираем этот код полностью
+# USER_CREDENTIALS = {
+#     "ktzh": "ktzhpass"
+# }
+# 
+# def login():
+#     st.title("Login")
+#     with st.form("login_form"):
+#         username = st.text_input("Username")
+#         password = st.text_input("Password", type="password")
+#         submitted = st.form_submit_button("Login")
+# 
+#         if submitted:
+#             if USER_CREDENTIALS.get(username) == password:
+#                 st.session_state.logged_in = True
+#                 st.rerun()
+#             else:
+#                 st.error("Invalid username or password")
 
 # Initialize session state
-if "logged_in" not in st.session_state:
-    st.session_state.logged_in = False
-
-if not st.session_state.logged_in:
-    login()
-    st.stop()
+# if "logged_in" not in st.session_state:
+#     st.session_state.logged_in = False
+# 
+# if not st.session_state.logged_in:
+#     login()
+#     st.stop()
 
 def card(title, text, color):
         return st.markdown(f"""
